@@ -12,7 +12,9 @@ I build web applications and I'm open to remote junior developer roles.
 ## 🚀 My Projects
 | Project | Description | Live |
 |---------|-------------|------|
-| [School Portal](https://github.com/weezy1234556/school-portal-frms) | A web portal for school admissions and admin management | [Live Demo](https://weezy1234556.github.io/school-portal-frms) |
+| [School Portal](https://github.com/weezy1234556/school-portal-frms) | Web portal for school admissions and admin management | [Live Demo](https://weezy1234556.github.io/school-portal-frms) |
+| [Canteen Ordering System](https://github.com/weezy1234556/canteen-ordering-system) | Web app for ordering food from a school canteen | [Live Demo](https://weezy1234556.github.io/canteen-ordering-system) |
+| [School Website](https://github.com/weezy1234556/school-wesite) | Responsive school website with programs and activities | [Live Demo](https://weezy1234556.github.io/school-wesite) |
 
 ## 📫 Reach Me
 📧 Wisdomkemeh802@gmail.com
